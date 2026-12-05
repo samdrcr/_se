@@ -1,0 +1,10 @@
+name = "my_proofs"
+defaultTargets = ["MyProofs"]
+
+# CHECK: the package name must match the `name` in minilib's own lakefile
+[[require]]
+name = "minilib"
+path = "../minilib_clone/lean-minilib"
+
+[[lean_lib]]
+name = "MyProofs"
