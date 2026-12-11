@@ -4,7 +4,7 @@
 | :-- | :-- |
 | **Institution** | National Quemoy University (NQU), Department of Computer Science and Information Engineering |
 | **Course** | Modern Software Engineering |
-| **Student** | Fan, Quan-Rong (范權榮) |
+| **Student** | 范權榮 |
 | **Student ID** | 111210557 |
 
 ## Abstract
